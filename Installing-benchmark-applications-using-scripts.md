@@ -7,7 +7,7 @@ dnf install pcre-devel
 dnf install libxml2-devel
 ```
 
-Add environment variable `OMEGA_HOME` to shell configuration script, for example, `.bashrc` or `.zshrc`. 
+Add environment variable `OMEGA_HOME` to shell configuration script, for example, `.bashrc` or `.zshrc`.
 
 ```sh
 export OMEGA_HOME="your/preferred/dir/here"
@@ -17,12 +17,26 @@ export OMEGA_HOME="your/preferred/dir/here"
 
 ### How-to
 
-Run the below commands and the *scripts* will sort it out. 
+Run the below commands and the *scripts* will sort it out.
 ```sh
 cd $OMEGA_HOME/apache-httpd
 ./download-compile-apache.sh
 ```
 
+### Run the server (manually)
+
+```sh
+$OMEGA_HOME/apache-httpd/install/bin/apachectl -f conf/httpd.conf -k start
+```
+
+The server will start to run on **port 7000**. 
+
 ### Sample output
 
-TBA
+#### Compile
+
+![compile](imgs/compile-apache-with-php-output.png)
+
+#### Test the availability of the server
+
+![test](imgs/test-php-sample-output.png)
