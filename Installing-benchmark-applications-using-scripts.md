@@ -3,6 +3,8 @@
 Install via package manager, such as `dnf` in modern Fedoras:
 
 ```sh
+dnf install tar wget
+dnf install gcc make
 dnf install pcre-devel
 dnf install libxml2-devel
 ```
