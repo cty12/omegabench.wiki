@@ -44,3 +44,22 @@ The server will start to run on **port 7000**.
 #### Test the availability of the server
 
 ![test](imgs/test-php-sample-output.png)
+
+## Install and configure Mongoose (as web server)
+
+![Mongoose](imgs/logos/mongoose.png)
+
+### How-to
+
+```sh
+cd $OMEGA_HOME/mongoose
+./download-compile-mongoose.sh
+```
+
+### Run the server manually
+
+```sh
+$OMEGA_HOME/mongoose/mongoose $OMEGA_HOME/mongoose/mg.conf
+```
+
+The server will start to run on **port 7000**. 
