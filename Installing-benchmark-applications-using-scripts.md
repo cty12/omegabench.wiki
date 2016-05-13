@@ -15,6 +15,8 @@ export OMEGA_HOME="your/preferred/dir/here"
 
 ## Install and configure Apache (with PHP)
 
+![Apache logo](imgs/logos/apache.png)
+
 ### How-to
 
 Run the below commands and the *scripts* will sort it out.
