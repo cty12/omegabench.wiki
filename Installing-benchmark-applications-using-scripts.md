@@ -39,7 +39,7 @@ The server will start to run on **port 7000**.
 
 #### Compile
 
-![compile](imgs/compile-apache-with-php-output.png)
+![compile](imgs/compile-apache-with-php-output-centos.png)
 
 #### Test the availability of the server
 
