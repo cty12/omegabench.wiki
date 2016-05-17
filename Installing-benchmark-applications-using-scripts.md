@@ -33,7 +33,7 @@ cd $OMEGA_HOME/apache-httpd
 $OMEGA_HOME/apache-httpd/install/bin/apachectl -f conf/httpd.conf -k start
 ```
 
-The server will start to run on **port 7000**. 
+The server will start to run on **port 7000**.
 
 ### Sample output
 
@@ -58,8 +58,10 @@ cd $OMEGA_HOME/mongoose
 
 ### Run the server manually
 
+Add the configuration of mongoose to the `mg.conf` file in the `mongoose/` directory.
+
 ```sh
 $OMEGA_HOME/mongoose/mongoose $OMEGA_HOME/mongoose/mg.conf
 ```
 
-The server will start to run on **port 7000**. 
+The server will start to run on **port 7000**.
