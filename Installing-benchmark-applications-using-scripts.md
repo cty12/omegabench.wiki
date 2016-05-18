@@ -81,4 +81,4 @@ The server will start to run on **port 7000**.
 
 #### Test the availability of the server
 
-Same as the one of Apache httpd as they are all http servers.
+Same as the one of [Apache httpd](#test-the-availability-of-the-server) as they are all http servers.
