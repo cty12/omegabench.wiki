@@ -1,3 +1,9 @@
+## Table of Contents
+
+1. [Install dependencies](#Install-dependencies)
+2. [Install and configure Apache](#Install-and-configure-apache-with-php)
+3. [Install Mongoose](#Install-and-configure-mongoose-as-web-server)
+
 ## Install dependencies
 
 Install via package manager, such as `dnf` in modern Fedoras:
@@ -7,6 +13,7 @@ dnf install tar wget # required when using Fedora mininal installation
 dnf install gcc make
 dnf install pcre-devel
 dnf install libxml2-devel
+dnf install xz       # for testing xz and tar
 ```
 
 Add environment variable `OMEGA_HOME` to shell configuration script, for example, `.bashrc` or `.zshrc`.
@@ -39,7 +46,7 @@ The server will start to run on **port 7000**.
 
 #### Compile
 
-![compile](imgs/compile-apache-with-php-output-centos.png)
+![compile-apache](imgs/compile-apache-with-php-output-centos.png)
 
 #### Test the availability of the server
 
@@ -65,3 +72,13 @@ $OMEGA_HOME/mongoose/mongoose $OMEGA_HOME/mongoose/mg.conf
 ```
 
 The server will start to run on **port 7000**.
+
+### Sample output
+
+#### Compile
+
+![compile-mongoose](imgs/compile-mongoose-output.png)
+
+#### Test the availability of the server
+
+Same as the one of Apache httpd as they are all http servers.
