@@ -1,8 +1,8 @@
 ## Table of Contents
 
-1. [Install dependencies](#Install-dependencies)
-2. [Install and configure Apache](#Install-and-configure-apache-with-php)
-3. [Install Mongoose](#Install-and-configure-mongoose-as-web-server)
+1. [Install dependencies](#install-dependencies)
+2. [Install and configure Apache](#install-and-configure-apache-with-php)
+3. [Install Mongoose](#install-and-configure-mongoose-as-web-server)
 
 ## Install dependencies
 
