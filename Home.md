@@ -12,3 +12,4 @@ __        _______ _     ____ ___  __  __ _____
 
 1. [Installing benchmark applications using scripts](Installing-benchmark-applications-using-scripts)
 2. [Running apache benchmark](Running-apache-benchmark)
+3. [Running xz decompression benchmark](Running-xz-decompression-benchmark)
