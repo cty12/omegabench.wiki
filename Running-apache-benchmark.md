@@ -1,3 +1,10 @@
+## Table of contents
+
+1. [Installing dependencies](#installing-dependencies)
+2. [Apache benchmark](#apache-benchmark)
+3. [Configuration](#configuration)
+4. [Running tests](#running-tests)
+
 ## Installing dependencies
 
 Install via package manager, such as `dnf` in modern Fedoras.
